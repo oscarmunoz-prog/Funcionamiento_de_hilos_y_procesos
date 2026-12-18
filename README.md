@@ -1,0 +1,1 @@
+Hay codigo en todos los ejercicios menos en el 8 debido a que el enunciado solo pedia completar una tabla dentro del documento Word

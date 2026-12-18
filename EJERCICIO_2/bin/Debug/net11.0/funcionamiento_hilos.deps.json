@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "funcionamiento_hilos/1.0.0": {
+        "runtime": {
+          "funcionamiento_hilos.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "funcionamiento_hilos/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

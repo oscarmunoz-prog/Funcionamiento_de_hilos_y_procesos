@@ -1,0 +1,16 @@
+F:\DAM2\PROGRAMACION DE SERVICIOS\funcionamiento_hilos\EJERCICIO_4\bin\Debug\net11.0\EJERCICIO_4.exe
+F:\DAM2\PROGRAMACION DE SERVICIOS\funcionamiento_hilos\EJERCICIO_4\bin\Debug\net11.0\EJERCICIO_4.deps.json
+F:\DAM2\PROGRAMACION DE SERVICIOS\funcionamiento_hilos\EJERCICIO_4\bin\Debug\net11.0\EJERCICIO_4.runtimeconfig.json
+F:\DAM2\PROGRAMACION DE SERVICIOS\funcionamiento_hilos\EJERCICIO_4\bin\Debug\net11.0\EJERCICIO_4.runtimeconfig.dev.json
+F:\DAM2\PROGRAMACION DE SERVICIOS\funcionamiento_hilos\EJERCICIO_4\bin\Debug\net11.0\EJERCICIO_4.dll
+F:\DAM2\PROGRAMACION DE SERVICIOS\funcionamiento_hilos\EJERCICIO_4\bin\Debug\net11.0\EJERCICIO_4.pdb
+F:\DAM2\PROGRAMACION DE SERVICIOS\funcionamiento_hilos\EJERCICIO_4\obj\Debug\net11.0\EJERCICIO_4.GeneratedMSBuildEditorConfig.editorconfig
+F:\DAM2\PROGRAMACION DE SERVICIOS\funcionamiento_hilos\EJERCICIO_4\obj\Debug\net11.0\EJERCICIO_4.AssemblyInfoInputs.cache
+F:\DAM2\PROGRAMACION DE SERVICIOS\funcionamiento_hilos\EJERCICIO_4\obj\Debug\net11.0\EJERCICIO_4.AssemblyInfo.cs
+F:\DAM2\PROGRAMACION DE SERVICIOS\funcionamiento_hilos\EJERCICIO_4\obj\Debug\net11.0\EJERCICIO_4.csproj.CoreCompileInputs.cache
+F:\DAM2\PROGRAMACION DE SERVICIOS\funcionamiento_hilos\EJERCICIO_4\obj\Debug\net11.0\EJERCICIO_4.dll
+F:\DAM2\PROGRAMACION DE SERVICIOS\funcionamiento_hilos\EJERCICIO_4\obj\Debug\net11.0\refint\EJERCICIO_4.dll
+F:\DAM2\PROGRAMACION DE SERVICIOS\funcionamiento_hilos\EJERCICIO_4\obj\Debug\net11.0\EJERCICIO_4.pdb
+F:\DAM2\PROGRAMACION DE SERVICIOS\funcionamiento_hilos\EJERCICIO_4\obj\Debug\net11.0\EJERCICIO_4.genruntimeconfig.cache
+F:\DAM2\PROGRAMACION DE SERVICIOS\funcionamiento_hilos\EJERCICIO_4\obj\Debug\net11.0\ref\EJERCICIO_4.dll
+F:\DAM2\PROGRAMACION DE SERVICIOS\funcionamiento_hilos\EJERCICIO_4\obj\Debug\net11.0\EJERCICI.6EF4A7AE.Up2Date
